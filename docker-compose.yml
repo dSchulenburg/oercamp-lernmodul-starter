@@ -12,7 +12,7 @@
 # und rufe dann http://localhost:5174 auf.
 services:
   werkbank:
-    image: dadalama/oercamp-werkbank:1.0
+    image: dadalama/oercamp-werkbank:1.2
     # Nur noetig, wenn du das Image selbst bauen willst statt es zu ziehen.
     # Dafuer brauchst du das Vorlagen-Repo mit dem Dockerfile:
     # build: .

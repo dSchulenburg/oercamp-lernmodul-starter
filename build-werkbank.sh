@@ -10,7 +10,7 @@ set -e
 cd "$(dirname "$0")"
 
 IMAGE="dadalama/oercamp-werkbank"
-TAG="1.0"
+TAG="1.2"
 
 case "$1" in
   --lokal)

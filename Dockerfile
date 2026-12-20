@@ -7,7 +7,11 @@
 #   docker run --rm -it -p 5173:5173 -v "${PWD}:/work" dadalama/oercamp-werkbank
 #
 # Bauen: ./build-werkbank.sh
-FROM node:20-alpine
+# Node 22 statt 20 (20.09.2026): Node 20 "Iron" ist seit 30.04.2026 aus der Wartung
+# und bekommt keine Sicherheitspatches der Laufzeit mehr. Das hier ist das Image,
+# das bei Workshops auf FREMDEN Rechnern laeuft -- eine veraltete Laufzeit ist dort
+# nicht unser Problem allein. Vite 6 unterstuetzt Node 22.
+FROM node:22-alpine
 
 LABEL org.opencontainers.image.title="OERcamp Lernmodul-Werkbank" \
       org.opencontainers.image.description="Vite+React-Entwicklungsumgebung fuer interaktive Mini-Lernmodule. Ein Befehl, keine Installation." \
